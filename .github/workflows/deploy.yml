@@ -1,10 +1,6 @@
 name: Deploy docs to GitHub Pages via mkdocs
 
-on:
-  push:
-    branches:
-      - master
-
+on: workflow_dispatch
 jobs:
   deploy:
     name: Deploy docs
